@@ -6,6 +6,7 @@
   font-family: "open sans", serif;
   color: #1b1b1b;
   width: 1120px;
+  line-height: 150%;
   box-sizing: border-box;
   margin: auto;
   background-color: #f5f4f0;
@@ -13,43 +14,50 @@
   border-radius: 28px;
   box-sizing: border-box;
 }
-img {
-  border-radius: 28px;
-  margin-bottom: 20px;
-  margin-top: 48px;
-}
-.subtitulo {
-  text-align: center;
-  font-size: 16px;
-  font-style: italic;
-  color: #333;
-  margin-top: 24px;
-  margin-bottom: 40px;
-}
-#page {
-  margin-top: 64px;
-}
-#photo1 {
-  padding-bottom: 40px;
-}
-#descubra3 {
-  color: #333;
-  padding-top: 8px;
+body {
+  padding-top: 88px;
 }
 #head {
   color: #e1624f;
   font-size: 16px;
   font-weight: bold;
   text-transform: uppercase;
-  padding-top: 0;
+}
+.busangeral {
+  margin-top: 40px;
+}
+img {
+  border-radius: 28px;
+  margin-bottom: 20px;
+}
+.subtitulo {
+  text-align: center;
+  font-size: 16px;
+  font-style: italic;
+  color: #333;
+  padding-bottom: 40px;
+  border-bottom: solid 1px #d9d9d9;
 }
 main {
+  border: red solid 1px;
   padding-top: 64px;
+}
+#page {
+  padding-top: 64px;
+}
+.templo1 {
+  margin-top: 64px;
+}
+.templo3 {
+  margin-top: 48px;
+}
+#descubra3 {
+  color: #333;
+  padding-top: 8px;
 }
 h1 {
   font-size: 36px;
   font-weight: bold;
-  border-top: 8px;
 }
 h2 {
   font-size: 32px;
@@ -92,15 +100,14 @@ a {
 #asmelhores {
   text-align: center;
   margin-top: 40px;
-  border-style: solid;
 }
-
 footer {
-  color: red;
+  justify-content: center;
   text-align: center;
-  padding-top: 0px;
-  border-style: solid;
-} 
-footer img { 
-  vertical-align: top;
+  font-family: "alice";
+  margin-top: 65px;
+}
+footer img {
+  vertical-align: middle;
+  margin: 0;
 }
