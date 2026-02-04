@@ -88,20 +88,19 @@ a {
   margin-top: 40px;
   border-bottom: solid 1px;
   border-color: #d9d9d9;
-  
 }
 #asmelhores {
   text-align: center;
   margin-top: 40px;
-  margin-bottom: 65px;
+  border-style: solid;
 }
-/* falta terminar o encaixe do coraçao */
+
 footer {
-  border-color: red;
-  border-style: dotted;
+  color: red;
   text-align: center;
-  margin: auto;
-}
-footer img {
-  text-align: end;
+  padding-top: 0px;
+  border-style: solid;
+} 
+footer img { 
+  vertical-align: top;
 }
